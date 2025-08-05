@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let vetor = []
+        let pares = []
+        let impares = []
+
+        for(let i = 0; i<6;i++){
+            let numero = parseFloat(prompt(`Digite o ${i+1}º número de 6`))
+            vetor[i] = numero
+        }
+
+            for(i=0;i<vetor.length;i++){
+                if(vetor[i]%2===0){
+                    pares.push(vetor[i])
+
+                }
+                else if( vetor[i]%2!==0){
+                    impares.push(vetor[i])
+                }
+            }
+
+        console.log(pares)
+        console.log("A quatidade de números pares é: "+pares.length)
+        console.log(impares)
+        console.log("A quantidade de números impares é: "+impares.length)
+    </script>
+</body>
+</html>

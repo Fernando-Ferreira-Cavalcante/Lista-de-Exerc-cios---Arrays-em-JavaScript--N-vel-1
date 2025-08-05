@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let vetor =[]
+        let mult2 = []
+        let mult3 = []
+        let ambos = []
+
+        for(let i = 0;i<7;i++){
+            let numero = parseFloat(prompt(`Digite o ${i+1}º de 7`))
+            vetor[i] = numero
+        }
+        for(i=0;i<vetor.length;i++){
+                if(vetor[i]%2===0 && vetor[i]%3===0){
+                ambos.push(vetor[i]);
+            }
+            else if(vetor[i]%2==0){
+                mult2.push(vetor[i]);
+            }
+            else if(vetor[i]%3===0){
+                mult3.push(vetor[i]);
+            }
+        
+        }
+        console.log("Os multiplos de 2 são: "+mult2)
+        console.log("Os multiplos de 3 são: "+mult3)
+        console.log("Os multiplos de 2 e de 3 são: "+ambos)
+    </script>
+</body>
+</html>
